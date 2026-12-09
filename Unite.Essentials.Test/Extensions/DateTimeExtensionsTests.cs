@@ -6,7 +6,7 @@ namespace Unite.Essentials.Tests.Extensions;
 [TestClass]
 public class DateTimeExtensionsTests
 {
-    [TestMethod("'RelativeFrom' should calculate relative day")]
+    [TestMethod(DisplayName = "'RelativeFrom' should calculate relative day")]
     public void RelativeFrom_WithDates()
     {
         DateTime? anchorDate = new DateTime(2020, 01, 30, 17, 30, 30);
@@ -19,7 +19,7 @@ public class DateTimeExtensionsTests
         Assert.AreEqual(1, eventDay2);
     }
 
-    [TestMethod("'RelativeFrom' should return null if any date is not set")]
+    [TestMethod(DisplayName = "'RelativeFrom' should return null if any date is not set")]
     public void RelativeFrom_WithoutDates()
     {
         DateTime? anchorDate1 = new DateTime(2020, 01, 30, 17, 30, 30);

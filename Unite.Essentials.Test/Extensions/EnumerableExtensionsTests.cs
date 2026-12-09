@@ -6,7 +6,7 @@ namespace Unite.Essentials.Test.Extensions;
 [TestClass]
 public class EnumerableExtensionsTests
 {
-    [TestMethod("'IsEmpty' should return 'true' if collection is null or empty")]
+    [TestMethod(DisplayName = "'IsEmpty' should return 'true' if collection is null or empty")]
     public void IsEmpty_WithEmptyCollection()
     {
         int[] a = [];
@@ -16,7 +16,7 @@ public class EnumerableExtensionsTests
         Assert.IsTrue(b.IsEmpty());
     }
 
-    [TestMethod("'IsEmpty' should return 'false' if collection is not empty")]
+    [TestMethod(DisplayName = "'IsEmpty' should return 'false' if collection is not empty")]
     public void IsEmpty_WithNotEmptyCollection()
     {
         int[] a = [1, 2, 3];
@@ -24,7 +24,7 @@ public class EnumerableExtensionsTests
         Assert.IsFalse(a.IsEmpty());
     }
 
-    [TestMethod("'IsNotEpmty' should return 'false' if collection is null or empty")]
+    [TestMethod(DisplayName = "'IsNotEpmty' should return 'false' if collection is null or empty")]
     public void IsNotEmpty_WithEmptyCollection()
     {
         int[] a = [];
@@ -34,7 +34,7 @@ public class EnumerableExtensionsTests
         Assert.IsFalse(b.IsNotEmpty());
     }
 
-    [TestMethod("'IsNotEmpty' should return 'true' if collection is not empty")]
+    [TestMethod(DisplayName = "'IsNotEmpty' should return 'true' if collection is not empty")]
     public void IsNotEmpty_WithNotEmptyCollection()
     {
         int[] a = [1, 2, 3];
@@ -42,7 +42,7 @@ public class EnumerableExtensionsTests
         Assert.IsTrue(a.IsNotEmpty());
     }
 
-    [TestMethod("'ToArrayOrNull' should return an array if collection is not empty")]
+    [TestMethod(DisplayName = "'ToArrayOrNull' should return an array if collection is not empty")]
     public void ToArrayOrNull_WithNotEmptyCollection()
     {
         int[] a = [1, 2, 3];
@@ -53,7 +53,7 @@ public class EnumerableExtensionsTests
         Assert.AreEqual(3, a[2]);
     }
 
-    [TestMethod("'ToArrayOrNull' should return null if collection is empty")]
+    [TestMethod(DisplayName = "'ToArrayOrNull' should return null if collection is empty")]
     public void ToArrayOrNull_WithEmptyCollection()
     {
         int[] a = [];

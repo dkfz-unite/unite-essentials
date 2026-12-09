@@ -7,7 +7,7 @@ namespace Unite.Essentials.Test.Extensions;
 [TestClass]
 public class ExpressionExtensionsTests
 {
-    [TestMethod("'Join' should combine two expressions")]
+    [TestMethod(DisplayName = "'Join' should combine two expressions")]
     public void JoinTest()
     {
         var aModel1 = new SubModelA { BModel = new SubModelB { Value = 1 } };

@@ -8,7 +8,7 @@ namespace Unite.Essentials.Test.Converters;
 [TestClass]
 public class EnumAliasJsonConverterTests
 {
-    [DataTestMethod]
+    [TestMethod]
     [DataRow("alpha", TestEnum.First)]
     [DataRow("ALTERNATE", TestEnum.First)]
     [DataRow("second", TestEnum.Second)]

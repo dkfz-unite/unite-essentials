@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Unite.Essentials.Test/Unite.Essentials.Test.csproj" />
+  <Project Path="Unite.Essentials/Unite.Essentials.csproj" />
+</Solution>

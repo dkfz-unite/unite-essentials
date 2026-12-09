@@ -32,7 +32,7 @@ public class EnumExtensionsTests
         Assert.AreEqual("99", result);
     }
 
-    [DataTestMethod]
+    [TestMethod]
     [DataRow("aliased-value", TestEnum.Aliased)]
     [DataRow("ALIASED-VALUE", TestEnum.Aliased)]
     [DataRow("alias", TestEnum.Aliased)]
@@ -56,7 +56,7 @@ public class EnumExtensionsTests
         Assert.AreEqual(TestEnum.Both, result);
     }
 
-    [DataTestMethod]
+    [TestMethod]
     [DataRow("")]
     [DataRow(" ")]
     [DataRow("unknown")]
@@ -65,13 +65,13 @@ public class EnumExtensionsTests
     [DataRow("Aliased, Both")]
     public void FromAliasString_WithInvalidValue_ThrowsFormatException(string value)
     {
-        Assert.ThrowsException<FormatException>(() => value.FromAliasString<TestEnum>());
+        Assert.ThrowsExactly<FormatException>(() => value.FromAliasString<TestEnum>());
     }
 
     [TestMethod]
     public void FromAliasString_WithNull_ThrowsArgumentNullException()
     {
-        Assert.ThrowsException<ArgumentNullException>(() => ((string)null).FromAliasString<TestEnum>());
+        Assert.ThrowsExactly<ArgumentNullException>(() => ((string)null).FromAliasString<TestEnum>());
     }
 
     [TestMethod]
